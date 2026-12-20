@@ -1,20 +1,15 @@
-# Hi, I'm Dorsea — Construction Technology Consultant 🏗️
+# Dorsea Colwell
 
-I help residential builders win more business through technology — modern websites, lead systems, and construction software done right.
+I come from residential construction and I'm building modern construction management software from the field up — designed for builders and subcontractors of every size, from small crews to large organizations.
 
-**Procore Certified** (Core Tools — GC) · Currently completing Procore Admin Certification
+Most construction software is bloated and built for the office instead of the jobsite. I'm building a simpler, faster alternative that works on a phone first and scales to the whole company.
 
-## 🔨 Construction Tech Projects
+## What I'm Building
+- **Construction Management Platform** *(private repo, active development)* — Full-stack web app built with Next.js, TypeScript, Tailwind CSS, SQLite/Postgres, and Playwright. Covers projects, work orders, daily logs, preset & dependency-based schedules, budgets and multi-lot invoicing, clickable site maps, no-login subcontractor portals, and built-in English / Spanish / Mandarin support.
 
-- **[Cervelle Homes — Website Redesign](https://cervellehomes.vercel.app)**
-  Full redesign concept for a residential builder: modern UI, lead capture, mobile-first. Built with Next.js, deployed on Vercel.
+## Earlier Projects
+- **[Cervelle Homes Website Redesign](https://cervellehomes.vercel.app)** — Mock unfinished builder website concept (Next.js, Vercel).
+- **IT & Systems:** [osTicket Setup](https://github.com/DorseaColwell/osticket-prereqs) · [Ticket Lifecycle](https://github.com/DorseaColwell/ticket-lifecycle) · [Active Directory in Azure](https://github.com/DorseaColwell/configure-ad)
 
-## 🛠️ Background: IT & Systems
-
-Before construction tech, I built hands-on IT infrastructure projects:
-- [osTicket Help Desk — Install & Config](https://github.com/DorseaColwell/osticket-prereqs) · [Ticket Lifecycle](https://github.com/DorseaColwell/ticket-lifecycle)
-- [Active Directory in Azure VMs](https://github.com/DorseaColwell/configure-ad)
-
-## 🤳 Connect
-
+## Connect
 [LinkedIn](https://linkedin.com/in/dorseacolwell)
